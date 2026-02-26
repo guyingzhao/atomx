@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atoms | Login & Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-body">
+    <canvas id="atoms-canvas"></canvas>
+
+    <nav>
+        <div class="logo">ATOMS</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+        </div>
+        <a href="auth.html" class="btn-primary">Sign In</a>
+    </nav>
+
+    <div class="auth-container animate">
+        <h2 id="auth-title">Welcome Back</h2>
+        <form class="auth-form" id="auth-form">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="name@company.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <div class="form-group" id="confirm-password-group" style="display: none;">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" placeholder="••••••••">
+            </div>
+            <button type="submit" class="btn-primary" id="auth-submit"
+                style="width: 100%; padding: 1rem; cursor: pointer;">Sign In</button>
+        </form>
+        <div id="auth-message" class="message"></div>
+        <div class="auth-toggle">
+            <p id="toggle-text">Don't have an account? <span id="toggle-btn">Sign Up</span></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>
